@@ -3,7 +3,7 @@ import tkinter as tk
 
 root=tk.Tk()
 root.title("Roshambo")
-welcome=tk.Label(root, text="Rock, paper, scissors! The first to reach 3 wins will win the whole game!")
+welcome=tk.Label(root, text="Rock, paper, scissors!")
 welcome.pack()
 
 userchoice=""
